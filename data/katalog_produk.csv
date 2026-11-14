@@ -1,0 +1,61 @@
+product_id,product_name,category,base_price
+P001,Beras 5 kg,Makanan Pokok,70000
+P002,Minyak Goreng 2 L,Makanan Pokok,38000
+P003,Gula Pasir 1 kg,Makanan Pokok,17000
+P004,Tepung Terigu 1 kg,Makanan Pokok,13000
+P005,Mi Instan (5 pcs),Makanan Pokok,16000
+P006,Telur Ayam 1 kg,Makanan Pokok,30000
+P007,Kecap Manis 600 ml,Makanan Pokok,22000
+P008,Garam Dapur 500 g,Makanan Pokok,6000
+P009,Santan Instan 200 ml,Makanan Pokok,9000
+P010,Bumbu Racik,Makanan Pokok,5000
+P011,Air Mineral 600 ml (6 pcs),Minuman,20000
+P012,Teh Celup (25 pcs),Minuman,8000
+P013,Kopi Sachet (10 pcs),Minuman,14000
+P014,Susu UHT 1 L,Minuman,19000
+P015,Sirup 500 ml,Minuman,18000
+P016,Minuman Isotonik,Minuman,8000
+P017,Teh Botol (6 pcs),Minuman,24000
+P018,Susu Kental Manis,Minuman,12000
+P019,Jus Kemasan 1 L,Minuman,17000
+P020,Minuman Energi,Minuman,7000
+P021,Keripik Kentang,Camilan,11000
+P022,Biskuit Cokelat,Camilan,9000
+P023,Wafer,Camilan,7000
+P024,Kacang Kulit,Camilan,12000
+P025,Cokelat Batang,Camilan,15000
+P026,Permen (bungkus),Camilan,6000
+P027,Kerupuk Udang,Camilan,10000
+P028,Roti Tawar,Camilan,16000
+P029,Popcorn Siap Saji,Camilan,8000
+P030,Agar-agar Siap Makan,Camilan,5000
+P031,Deterjen Bubuk 800 g,Rumah Tangga,24000
+P032,Pewangi Pakaian,Rumah Tangga,15000
+P033,Sabun Cuci Piring 800 ml,Rumah Tangga,14000
+P034,Pembersih Lantai 800 ml,Rumah Tangga,16000
+P035,Tisu Gulung (4 pcs),Rumah Tangga,18000
+P036,Kantong Sampah,Rumah Tangga,9000
+P037,Pengharum Ruangan,Rumah Tangga,21000
+P038,Spons Cuci Piring,Rumah Tangga,6000
+P039,Obat Nyamuk Bakar,Rumah Tangga,7000
+P040,Cairan Pemutih,Rumah Tangga,11000
+P041,Sampo 170 ml,Perawatan Diri,19000
+P042,Sabun Mandi Cair 450 ml,Perawatan Diri,26000
+P043,Pasta Gigi 120 g,Perawatan Diri,12000
+P044,Sikat Gigi,Perawatan Diri,9000
+P045,Deodoran,Perawatan Diri,18000
+P046,Sabun Wajah,Perawatan Diri,23000
+P047,Pelembap Tubuh,Perawatan Diri,28000
+P048,Pembalut Wanita,Perawatan Diri,14000
+P049,Tabir Surya,Perawatan Diri,35000
+P050,Pencukur Kumis,Perawatan Diri,12000
+P051,Popok Bayi (isi 30),Bayi & Anak,65000
+P052,Susu Formula 400 g,Bayi & Anak,95000
+P053,Bubur Bayi,Bayi & Anak,15000
+P054,Tisu Basah Bayi,Bayi & Anak,14000
+P055,Sabun Bayi,Bayi & Anak,17000
+P056,Minyak Telon,Bayi & Anak,16000
+P057,Botol Susu,Bayi & Anak,35000
+P058,Biskuit Bayi,Bayi & Anak,13000
+P059,Bedak Bayi,Bayi & Anak,15000
+P060,Susu Anak 1+ 800 g,Bayi & Anak,110000

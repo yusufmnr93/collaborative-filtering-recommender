@@ -1,0 +1,10 @@
+variabel,tipe_data,keterangan,contoh
+transaction_id,string,ID unik transaksi (T0001-T1000),T0001
+customer_id,string,ID pelanggan (C001-C100),C022
+product_id,string,ID produk (P001-P060),P036
+product_name,string,Nama produk,Kantong Sampah
+category,kategori (nominal),Satu dari 6 kategori produk,Rumah Tangga
+transaction_date,tanggal (YYYY-MM-DD),Tanggal transaksi (2025-01-01 s.d. 2025-12-31),2025-01-01
+quantity,integer,Jumlah unit dibeli (1-6),1
+unit_price,integer,Harga satuan dalam rupiah,9500
+total_amount,integer,quantity x unit_price dalam rupiah,9500
