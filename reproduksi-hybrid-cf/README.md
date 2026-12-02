@@ -13,11 +13,12 @@ Folder ini terpisah dari proyek lain di repo ini.
 | `reproduksi_hybrid_cf.py` | Kode reproduksi, lengkap dengan `--selftest` |
 | `Reproduksi_Hybrid_CF.ipynb` | Versi notebook untuk Google Colab |
 | `hasil/hasil_ndcg.csv` | NDCG tiap skema, K, dan N (rata-rata 5 fold) |
+| `ml-100k/` | Dataset MovieLens 100K (`u.data`, `u.item`, `u.genre`, dst.) |
 | `hasil/grafik_ndcg.png`, `hasil/grafik_slide.png` | Grafik hasil |
 
 ## Dataset
 
-MovieLens 100K dari [GroupLens](https://grouplens.org/datasets/movielens/100k/) (100.000 rating, 943 user, 1.682 film, 19 genre). Dataset tidak disertakan di repo. Taruh folder `ml-100k` di folder ini, atau biarkan skrip mengunduhnya otomatis dari GroupLens.
+MovieLens 100K dari [GroupLens](https://grouplens.org/datasets/movielens/100k/) (100.000 rating, 943 user, 1.682 film, 19 genre). Salinan lengkap dataset ada di folder `ml-100k/` (termasuk `README` GroupLens yang memuat ketentuan pemakaian), jadi skrip langsung jalan tanpa mengunduh. Sumber asli tetap GroupLens; isinya sudah dicocokkan dengan versi resmi (rata-rata rating 3,52986).
 
 ## Menjalankan
 
